@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>상명일보</title>
+    <style>
+        /* 기본 초기화 및 폰트 설정 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #121212; /* 깊이감 있는 블랙 배경 */
+            color: #ffffff; 
+            font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+            letter-spacing: -0.5px;
+        }
+
+        /* 상단 헤더 (날짜 및 로고) */
+        .top-header {
+            display: flex;
+            align-items: center;
+            padding: 25px 30px;
+            border-bottom: 1px solid #222222;
+        }
+        .date {
+            font-size: 13px;
+            color: #888888;
+            flex: 1;
+        }
+        .logo {
+            flex: 2;
+            text-align: center;
+            font-family: 'Batang', 'Gowun Batang', serif; 
+            font-size: 46px;
+            font-weight: bold;
+            letter-spacing: 6px;
+            cursor: pointer;
+            color: #0077ff; /* 로고에 블루 포인트 적용 */
+        }
+        .empty-space {
+            flex: 1;
+        }
+
+        /* 메인 내비게이션 (메뉴바) */
+        .nav-bar {
+            display: flex;
+            align-items: center;
+            padding: 0 30px;
+            border-bottom: 3px solid #0077ff; /* 메인 블루 테마 라인 */
+        }
+        .menu-icons {
+            display: flex;
+            gap: 20px;
+            font-size: 18px;
+            cursor: pointer;
+            color: #0077ff;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            margin-left: 30px;
+        }
+        .nav-links li {
+            padding: 15px 25px;
+            font-weight: bold;
+            font-size: 17px;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+        .nav-links li:hover {
+            color: #0077ff;
+        }
+
+        /* 서브 내비게이션 */
+        .sub-nav {
+            padding: 12px 30px;
+            background-color: #1a1a1a;
+            border-bottom: 1px solid #222222;
+            font-size: 13px;
+            color: #999999;
+            display: flex;
+            gap: 20px;
+        }
+        .sub-nav span {
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+        .sub-nav span:hover {
+            color: #0077ff;
+        }
+
+        /* 메인 콘텐츠 영역 (그리드 레이아웃) */
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            display: flex;
+            gap: 40px;
+        }
+
+        /* 공통 기사 스타일 */
+        .article {
+            cursor: pointer;
+        }
+        .article:hover h1, .article:hover h2 {
+            color: #0077ff; /* 기사 마우스 올리면 블루 변환 */
+            text-decoration: underline;
+        }
+
+        /* 왼쪽 기사 (메인 헤드라인) */
+        .left-column {
+            flex: 2;
+        }
+        .left-column img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 4px;
+            background-color: #222222;
+        }
+        .left-column h1 {
+            font-size: 34px;
+            line-height: 1.4;
+            margin-top: 20px;
+            font-family: 'Batang', serif;
+            transition: color 0.2s;
+        }
+        .left-column p {
+            font-size: 15px;
+            color: #aaaaaa;
+            line-height: 1.7;
+            margin-top: 15px;
+        }
+
+        /* 오른쪽 기사 (서브 기사 2개 세로 배치) */
+        .right-column {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 35px; /* 서브 기사 간격 */
+            border-left: 1px solid #222222; /* 경계선 */
+            padding-left: 30px;
+        }
+        .right-column img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 4px;
+            background-color: #222222;
+        }
+        .right-column h2 {
+            font-size: 19px;
+            line-height: 1.4;
+            margin-top: 10px;
+            margin-bottom: 8px;
+            transition: color 0.2s;
+        }
+        .right-column p {
+            font-size: 13px;
+            color: #888888;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="top-header">
+            <div class="date">2026년 5월 16일(토)</div>
+            <div class="logo">상명일보</div>
+            <div class="empty-space"></div>
+        </div>
+
+        <div class="nav-bar">
+            <div class="menu-icons">
+                <span>☰</span> <span>🔍</span>
+            </div>
+            <ul class="nav-links">
+                <li>정치</li>
+                <li>경제</li>
+                <li>사회</li>
+                <li>IT/과학</li>
+            </ul>
+        </div>
+
+        <div class="sub-nav">
+            <span>상명멤버십 ≫</span>
+            <span>콘텐츠</span>
+            <span>신문·잡지</span>
+            <span>혜택</span>
+            <span>가입</span>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div class="left-column">
+            <a href="article1.html" style="text-decoration: none; color: inherit; display: block;">
+                <div class="article">
+                    <img src="https://via.placeholder.com/800x450/222222/0077ff?text=Main+Headline+Image" alt="메인 기사 이미지">
+                    <h1>"룸살롱 갔으면 자수하라"<br>코미디 같은 경찰의 현주소</h1>
+                    <p>최근 유흥업소 단속 과정에서 불거진 경찰 내부의 기강 해이 문제가 도마 위에 올랐다. 시민들의 신뢰를 바탕으로 움직여야 하는 공권력이 도리어 조롱의 대상이 된 현 상황에 대해 전문가들은 강도 높은 쇄신이 필요하다고 입을 모은다.</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="right-column">
+            <a href="article2.html" style="text-decoration: none; color: inherit; display: block;">
+                <div class="article">
+                    <img src="https://via.placeholder.com/400x200/222222/0077ff?text=Sub+Image+1" alt="서브 기사 1 이미지">
+                    <h2>이재용 '삼전 성과급' 첫 사과 "심려끼쳐 죄송"</h2>
+                    <p>해외 출장을 마치고 귀국한 이재용 삼성전자 회장이 노조에서 예고한 총파업 사태와 관련해 주주와 국민들에게 고개를 숙였다...</p>
+                </div>
+            </a>
+            
+            <a href="article3.html" style="text-decoration: none; color: inherit; display: block;">
+                <div class="article">
+                    <img src="https://via.placeholder.com/400x200/222222/0077ff?text=Sub+Image+2" alt="서브 기사 2 이미지">
+                    <h2>알바 구인 늘었는데 "쉴래요"… 현금 지원에 백수가 낫다?</h2>
+                    <p>최근 청년층 사이에서 단기 아르바이트 대신 정부나 지자체의 지원금을 받으며 구직 활동을 유예하는 인구가 늘어나며 경제적 우려가...</p>
+                </div>
+            </a>
+        </div>
+    </main>
+
+</body>
+</html>
